@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 确保页面在移动设备上正确显示 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Run 转 Docker Compose</title>
+    <!-- 链接到外部样式表 -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 主容器 -->
+    <div class="container">
+        <h1>Docker Run 转 Docker Compose</h1>
+        <!-- 输入容器 -->
+        <div class="input-container">
+            <!-- 用于输入 Docker Run 命令的文本区域 -->
+            <textarea id="dockerRunCommand" placeholder="请输入 docker run 命令..."></textarea>
+        </div>
+        <!-- 输出容器 -->
+        <div class="output-container">
+            <!-- 复制按钮 -->
+            <button id="copyButton" title="复制到剪贴板">复制</button>
+            <!-- 用于显示转换后的 Docker Compose 内容的预格式化文本 -->
+            <pre id="composeOutput"></pre>
+        </div>
+    </div>
+    <!-- 链接到外部 JavaScript 文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
